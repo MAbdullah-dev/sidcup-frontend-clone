@@ -1,0 +1,572 @@
+@font-face {
+  font-family: gillroy;
+  src: url(./Gilroy-Black.ttf);
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+  /* perspective: 800px; */
+}
+
+#navbar {
+  height: 150px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  z-index: 99;
+
+  img {
+    height: 80px;
+    margin-right: 50px;
+  }
+}
+
+#navbar .navlink ul {
+  display: flex;
+  gap: 20px;
+  position: relative;
+  z-index: 10;
+}
+
+#navbar .navlink ul li {
+  list-style: none;
+
+  a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    position: relative;
+    z-index: 10;
+  }
+}
+
+#navbar #button {
+  display: flex;
+  gap: 20px;
+}
+
+#navbar #button {
+  margin-left: 20px;
+  position: relative;
+  /* z-index: -1; */
+}
+
+#navbar #button button {
+  padding: 12px 36px;
+  border: 0;
+  border-radius: 25px;
+  background: #fff;
+  border: 0.3rem solid #95c11e;
+  position: relative;
+  z-index: 8;
+  overflow: hidden;
+  background-color: #000;
+
+  span {
+    color: #fff;
+  }
+}
+
+#navbar #button button span {
+  position: relative;
+  z-index: 8;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#navbar #button button .green {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-color: #9ed113;
+  top: 100%;
+  left: 0;
+  transition: top 0.4s ease;
+}
+
+#navbar #button button:hover .green {
+  top: 0;
+}
+
+#navbar #button button:hover span {
+  color: #000;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: fixed;
+  z-index: -1;
+}
+
+#main {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.301);
+}
+
+#page1 {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#page1 h1 {
+  font-size: 90px;
+  font-weight: 900;
+  position: relative;
+  z-index: 10;
+}
+
+#page1 h1::before {
+  content: "EAT. DRINK. PLAY.";
+  position: absolute;
+  color: #000;
+  top: -6px;
+  left: -6px;
+  -webkit-text-stroke: 2px #9ed113;
+  z-index: -1;
+}
+
+/* #page1 h1{
+    font-size: 90px;
+    font-weight: 900;
+} */
+#page1 h2 {
+  font-size: 25px;
+  font-weight: 900;
+  position: relative;
+  z-index: 10;
+}
+
+#page1 p {
+  font-size: 18px;
+  font-weight: 400;
+  width: 45%;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+#page2 {
+  min-height: 100vh;
+  width: 100%;
+  z-index: 10;
+}
+
+#cursor {
+  width: 20px;
+  height: 20px;
+  background-color: #95c11e;
+  border-radius: 50%;
+  position: fixed;
+  z-index: 99;
+}
+
+#cursor-blur {
+  height: 500px;
+  width: 500px;
+  border-radius: 50%;
+  background-color: #96c11e57;
+  filter: blur(40px);
+  position: fixed;
+  z-index: 9;
+}
+
+#scroller {
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  z-index: 10;
+}
+
+#scroller h4 {
+  display: inline-block;
+  font-size: 80px;
+  font-weight: 900;
+  font-family: gillroy;
+  color: transparent;
+  -webkit-text-stroke: 2px #95c11e;
+  transition: all linear 0.4s;
+}
+
+#scroller h4:hover {
+  color: #95c11e;
+}
+
+#scroller::-webkit-scrollbar {
+  display: none;
+}
+
+#scroller .scroller-in {
+  white-space: nowrap;
+  display: inline-block;
+  animation-name: scroll;
+  animation-duration: 25s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+#about-us {
+  height: 40vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 50px;
+  margin-top: 80px;
+}
+
+#about-us img {
+  height: 220px;
+  width: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+#about-us .about-us-in {
+  width: 50%;
+  text-align: center;
+
+  h3 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 20px;
+  }
+}
+
+#card-container {
+  overflow: hidden;
+  margin-top: 100px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.card {
+  border-radius: 25px;
+  margin-top: 50px;
+  height: 80%;
+  width: 28%;
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+  transition: all ease 0.5s;
+  --bs-card-border-width: 0%;
+  /* background-color: #9ed113; */
+  background-position: center;
+  background-size: cover;
+}
+
+.card > h4 {
+  position: absolute;
+  bottom: 10%;
+  left: 5%;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+#card1 {
+  background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/home-toptracer-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+
+#card2 {
+  background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-4-1024x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+
+#card3 {
+  background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/home-lessons-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+
+#card-container .overlay {
+  height: 100%;
+  width: 100%;
+  background-color: #9ed113;
+  padding-top: 100px;
+  border-radius: 25px;
+  opacity: 0;
+  position: relative;
+  z-index: 10;
+  transition: all ease 0.5s;
+
+  h4 {
+    color: #000;
+    font-size: 30px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    font-weight: 800;
+    margin: 10px;
+  }
+
+  p {
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    margin: 20px;
+  }
+}
+
+#card-container .card:hover .overlay {
+  opacity: 1;
+}
+
+#card-container .card:hover {
+  transform: rotate3d(-0.5, 1, 0, 20deg);
+}
+
+#green-div {
+  height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to left bottom, #95c11e, #039c3d);
+}
+
+#green-div h4 {
+  width: 50%;
+  font-size: 23px;
+  line-height: 40px;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 800;
+  color: #000;
+}
+
+#green-div img {
+  height: 100%;
+  width: 10%;
+  object-fit: cover;
+}
+
+#page3 {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+.carousel-item {
+  height: 100vh;
+  /* Set slide height to 100% viewport height */
+  width: 100%;
+  /* Set slide width to 100% */
+  position: relative;
+  /* Position relative for absolute positioning of text */
+  text-align: center;
+  /* Center text horizontally */
+  opacity: 0;
+  /* Initially hide slides */
+  transition: opacity 0.5s;
+  /* Fade transition */
+}
+
+.carousel-item.active {
+  opacity: 1;
+  /* Show active slide */
+}
+
+.carousel-item p {
+  width: 50%;
+  font-size: 20px;
+  font-weight: bold;
+  /* Increase text weight */
+  position: absolute;
+  /* Position text absolutely within slide */
+  top: 50%;
+  /* Center text vertically */
+  left: 0;
+  /* Center text horizontally */
+  right: 0;
+  /* Center text horizontally */
+  transform: translateX(50%);
+  /* Adjust vertical centering */
+}
+
+#page3 img {
+  position: absolute;
+  z-index: 99;
+  height: 40px;
+}
+
+#page3 #colin1 {
+  left: 15%;
+  top: 20%;
+}
+
+#page3 #colin2 {
+  bottom: 9%;
+  right: 13%;
+}
+
+#page4 {
+  width: 100%;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+}
+#page4 .elms{
+  width: 25%;
+  height: 63%;
+  overflow: hidden;
+  border-radius: 20px;
+  position: relative;
+  z-index: 10;
+  
+}
+#page4 .elms h3{
+  transition: all ease 0.5s;
+  height: 100%;
+  width: 100%;
+  background-color: #9ed113;
+  font-family: gillroy;
+  color: #000;
+  font-weight: 900;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* scale: 1.1; */
+  position: absolute;
+  z-index: 10;
+}
+#page4 .elms img{
+  scale: 1.1;
+  transition: all ease 0.5s;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: relative;
+}
+#page4 .elms:hover h3{
+  color: #fff;
+  background: transparent;
+}
+#page4 .elms:hover img{
+  scale: 1;
+}
+#page4>h4{
+  font-family: gillroy;
+  font-size: 78px;
+  position: absolute;
+  color: #000;
+  top: -12%;
+  font-weight: 900;
+  -webkit-text-stroke: 2px #fff;
+}
+#footer{
+  height: 60vh;
+  width: 100%;
+  background: linear-gradient(to left bottom, #039c3d, #9ed113);
+  position: relative;
+
+}
+#footer img{
+  width: 28%;
+  height: 100%;
+  position: absolute;
+}
+#footer #f-elms{
+  height: 50vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+#footer #f-elms h5,p{
+  margin: 0;
+}
+#footer #f-elms h5{
+  color: #000;
+  font-size: 20px;
+  font-family: gillroy;
+  font-weight: 900;
+}
+#footer #f-elms p{
+  color: #000;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: gillroy;
+
+}
+#footer .f-logo img{
+  height: 95px;
+  width: 10%;
+  
+}
+#footer .f-logo {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  /* position: relative; */
+}
+/* #footer .f-logo i{
+  position: absolute;
+  bottom: 0;
+} */
+#footer .icon{
+  position: absolute;
+  bottom: 27%;
+  left: 9%;
+
+  a{
+    text-decoration: none;
+  }
+  i{
+    font-size: 35px;
+    color: #000;
+  }
+}
+#footer p{
+  margin-left: 8%;
+  color: #000;
+  font-family: gillroy;
+  font-size: 16px;
+  font-weight: 500;
+
+  span{
+    margin-left:7%;
+  }
+}
